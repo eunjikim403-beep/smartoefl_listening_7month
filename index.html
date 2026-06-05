@@ -1,0 +1,2078 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026년 3월 리스닝</title>
+<style>
+:root{--green:#075d58;--green2:#0d7770;--line:#cbdcda;--bg:#eef4f3;--panel:#fff;--soft:#e8f5f4;--text:#122426;--muted:#607174}
+*{box-sizing:border-box}
+body{margin:0;height:100vh;overflow:hidden;background:var(--bg);color:var(--text);font-family:Arial,"Malgun Gothic",sans-serif}
+.top{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;background:#07524e;color:#fff}
+.brand{font-size:19px;font-weight:900}.title{font-size:26px;font-weight:900;font-style:italic}.status{min-width:160px;text-align:right;font-weight:900}
+.menu{height:calc(100vh - 72px);display:grid;place-items:center;padding:28px;background:linear-gradient(180deg,#f4fbfa,#e8f1f0)}
+.menu-panel{width:min(760px,100%);background:#fff;border:1px solid var(--line);border-radius:8px;padding:42px;text-align:center;box-shadow:0 14px 30px rgba(0,0,0,.08)}
+.menu-panel h1{margin:0 0 8px;color:#074f4b;font-size:32px}.menu-panel p{margin:0 0 28px;color:var(--muted);font-size:17px}
+.menu-actions{display:grid;gap:14px;justify-items:center}
+.menu-btn{width:min(360px,100%);height:70px;border:1px solid #07524e;border-radius:6px;background:#075d58;color:#fff;font-size:22px;font-weight:900;cursor:pointer}
+.app{height:calc(100vh - 72px);min-height:0;display:grid;grid-template-columns:304px 1fr;background:#f7faf9}.app.hidden,.menu.hidden{display:none}
+.side{min-height:0;border-right:1px solid var(--line);background:#fff;display:grid;grid-template-rows:auto minmax(0,1fr)}
+.side-head{padding:18px 18px 12px;border-bottom:1px solid var(--line)}.back{width:100%;height:42px;border:1px solid var(--line);border-radius:6px;background:#fff;color:#07524e;font-weight:900;cursor:pointer}
+.list{min-height:0;overflow-y:auto;overflow-x:hidden;padding:14px 18px 22px;display:grid;gap:10px;align-content:start}.item{border:1px solid var(--line);border-radius:7px;background:#fff;text-align:left;padding:13px 14px;cursor:pointer}
+.item:hover,.item.active{border-color:var(--green2);background:var(--soft)}.item small{display:block;color:#01807a;font-weight:900;margin-bottom:4px}.item strong{font-size:15px}.item span{display:block;margin-top:5px;color:var(--muted);font-size:13px}
+.main{min-width:0;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr)}.bar{height:54px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;border-bottom:1px solid var(--line);background:#fff;color:#07524e;font-weight:900}
+.work{min-height:0;overflow:auto;padding:28px}.grid{display:grid;grid-template-columns:minmax(300px,440px) minmax(420px,1fr);gap:22px;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px;box-shadow:0 8px 18px rgba(0,0,0,.05)}
+.audio-card{text-align:center;display:grid;gap:16px;justify-items:center}.audio-icon{width:118px;height:118px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--green);font-size:48px;font-weight:900}
+.audio-card h2{margin:0;color:#0b3f3c}.audio-card p{margin:0;color:var(--muted);line-height:1.5}audio{width:100%;max-width:380px}
+.timer-note{min-height:24px;color:#07524e;font-weight:900}
+.question-card{display:grid;gap:20px}.q{padding-bottom:18px;border-bottom:1px solid var(--line)}.q:last-child{border-bottom:0;padding-bottom:0}
+.q h3{margin:0 0 14px;font-size:20px;line-height:1.35}.choices{display:grid;gap:10px}.choice{display:grid;grid-template-columns:32px 1fr;gap:10px;align-items:center;min-height:46px;padding:10px 12px;border:1px solid #bfd1cf;border-radius:5px;background:#fff;cursor:pointer;text-align:left;font-size:16px;line-height:1.35}
+.choice:hover,.choice.selected{border-color:var(--green2);background:var(--soft)}.letter{width:26px;height:26px;border:1px solid var(--green2);border-radius:50%;display:grid;place-items:center;font-weight:900;color:var(--green)}
+.nav{margin-top:20px;display:flex;justify-content:space-between;gap:12px}.nav button{height:42px;min-width:92px;border:1px solid #8eb4b0;border-radius:5px;background:#fff;color:#07524e;font-weight:900;cursor:pointer}.nav button.primary{background:#075d58;color:#fff;border-color:#075d58}
+.check-btn{height:42px;min-width:112px;border:1px solid #075d58;border-radius:5px;background:#075d58;color:#fff;font-weight:900;cursor:pointer}.check-summary{margin-top:12px;color:#07524e;font-weight:900}.choice.correct{border-color:#16803a;background:#e8f7ec}.choice.wrong{border-color:#c83d3d;background:#fdecec}.answer-mark{font-size:13px;font-weight:900;color:#607174}.saved{color:#087b73;font-weight:900}.empty{max-width:760px;margin:auto;text-align:center;color:var(--muted);font-size:18px;line-height:1.6}
+@media(max-width:920px){body{overflow:auto;height:auto}.top{height:auto;min-height:72px;gap:12px;flex-wrap:wrap}.title{font-size:22px}.app{height:auto;min-height:calc(100vh - 72px);grid-template-columns:1fr}.side{max-height:330px}.grid{grid-template-columns:1fr}.work{padding:18px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">스마트토플 동성로YBM</div>
+  <div class="title">TOEFL iBT Listening</div>
+  <div class="status" id="status">Menu</div>
+</header>
+
+<section class="menu" id="menu">
+  <div class="menu-panel">
+    <h1>B2 리스닝 수업</h1>
+    <p>학습할 유형을 선택하세요.</p>
+    <div class="menu-actions">
+      <button class="menu-btn" id="startAnnouncement" type="button">Announcement</button>
+      <button class="menu-btn" id="startAcademic1" type="button">학술주제 1</button>
+      <button class="menu-btn" id="startAcademic2" type="button">학술주제 2</button>
+      <button class="menu-btn" id="startAcademicExtra" type="button">학술주제 추가</button>
+      <button class="menu-btn" id="startCampus" type="button">Campus Life</button>
+    </div>
+  </div>
+</section>
+
+<main class="app hidden" id="app">
+  <aside class="side">
+    <div class="side-head"><button class="back" id="backMenu" type="button">메뉴로 돌아가기</button></div>
+    <div class="list" id="list"></div>
+  </aside>
+  <section class="main">
+    <div class="bar"><span id="sectionTitle">Announcement</span><span id="progress">1 / 25</span></div>
+    <div class="work" id="work"></div>
+  </section>
+</main>
+
+<script>
+const items = [
+  {n:1,audio:"audio/01.wav",title:"Living on Campus",intro:"Listen to an announcement in a classroom.",questions:[
+    {text:"What is one advantage mentioned about living on campus?",choices:["Students can have private rooms without roommates.","Students live close to classrooms and other facilities.","Students receive free meals at the dorm cafeterias.","Students are guaranteed housing for all four years."]},
+    {text:"What can be inferred about the \"specialty dorms\"?",choices:["They are available only to graduate students.","They are designed to help students focus on academics.","They are the most expensive housing option.","They are located far from the main campus."]}]},
+  {n:2,audio:"audio/02.wav",title:"Child Care Center",intro:"Listen to an announcement in a classroom.",questions:[
+    {text:"Who has priority to enroll their children at the Child Care Center?",choices:["University faculty members","Full-time students","Part-time students","Community residents"]},
+    {text:"Why does the speaker mention that space is limited?",choices:["To explain why the center has shorter hours on Fridays","To encourage parents to enroll their children early","To warn that the center is closing soon","To justify higher childcare fees"]}]},
+  {n:3,audio:"audio/03.wav",title:"Coffeehouse Concerts",intro:"Listen to an announcement in a classroom.",questions:[
+    {text:"What is one advantage of the campus coffeehouse concerts?",choices:["They are held every day of the week.","They allow students to discuss their interest.","They are free for students, unlike other venues with cover charges.","They only feature professional musicians."]},
+    {text:"Why is the cafe setting up light and sound equipment for the concerts?",choices:["To ensure the coffee is served efficiently","To create an authentic live concert atmosphere","To make the coffeehouse look more modern","To prevent noise from disturbing nearby classrooms"]}]},
+  {n:4,audio:"audio/04.wav",title:"Writing Fundamentals Course",intro:"Listen to an announcement.",questions:[
+    {text:"Why does the passage mention that professors have complained for years?",choices:["To explain why the course will be offered online","To show the reason the university decided to require the class","To suggest that professors need more training in teaching writing","To argue that students do not need to take writing courses"]},
+    {text:"What can be inferred about the outcome of completing the writing fundamentals course?",choices:["Students will automatically get higher grades in all classes.","Students will be able to write successful research papers.","Students will no longer need any help from professors.","Students will focus primarily on creative writing."]}]},
+  {n:5,audio:"audio/05.wav",title:"Free Tennis Classes",intro:"Listen to an announcement.",questions:[
+    {text:"Why will tennis classes at the recreation center be offered free of charge?",choices:["Because fewer students were signing up for the classes","Because the center received funding to boost students' interest in athletics","Because students requested longer class hours","Because the center is closing soon"]},
+    {text:"What can be inferred about students who were previously unable to take tennis classes?",choices:["They were not interested in athletics","They could not afford the hourly fees","They preferred other sports","They were required to take different classes"]}]},
+  {n:6,audio:"audio/06.wav",title:"Bus Service",intro:"Listen to an announcement.",questions:[
+    {text:"Why is the university discontinuing the free bus service?",choices:["The buses are old and unsafe.","Few students use the buses, and they are costly to operate.","Students prefer walking to using the buses.","The bus routes are too long and complicated."]},
+    {text:"What will the university do with the money saved from discontinuing the bus service?",choices:["Hire more bus drivers","Improve the bus routes","Expand the student parking lots","Offer discounts on public transportation"]}]},
+  {n:7,audio:"audio/07.wav",title:"Breakfast Foods",intro:"Listen to an announcement.",questions:[
+    {text:"What is the main purpose of the announcement?",choices:["To explain why breakfast prices are increasing","To inform students that hot breakfast foods will be replaced with cold items","To advertise new dining hall locations","To describe how students can cook their own breakfast"]},
+    {text:"What is the benefit of this policy?",choices:["Because food in the dining hall tends to be cheaper","Because students will eat less breakfast due to hot foods","Because fewer students will come to the dining hall","Because the dining halls will close earlier"]}]},
+  {n:8,audio:"audio/08.wav",title:"Evening Computer Classes",intro:"Listen to an announcement.",questions:[
+    {text:"What is the main purpose of the announcement?",choices:["To inform students that the computer department will raise tuition","To explain that evening computer classes may be added to reduce overcrowding","To announce new computer lab locations","To discuss hiring more professors for daytime classes"]},
+    {text:"What can be inferred about the department's decision to offer evening classes?",choices:["It will be expensive, but it is seen as the most cost-effective solution","Evening classes will replace some daytime classes","The department will not hire additional instructors","Only graduate students can attend evening classes"]}]},
+  {n:9,audio:"audio/09.wav",title:"Special Dining Event",intro:"Listen to an announcement.",questions:[
+    {text:"What is the main purpose of the announcement?",choices:["To inform students about a special dining event and explain its purpose and fee","To announce a permanent change in dining hall meals","To advertise cooking classes for students","To inform students that dining hall hours are being extended"]},
+    {text:"Why is the university charging a small additional fee for these dinners?",choices:["To discourage students from attending","To cover the cost of special gourmet food ingredients","To pay the culinary students a salary","To fund other campus events"]}]},
+  {n:10,audio:"audio/10.wav",title:"Sculpture Program",intro:"Listen to an announcement.",questions:[
+    {text:"What is the main purpose of the announcement?",choices:["To explain a new art course being added next year","To announce the elimination of the sculpture program and explain why","To encourage more students to major in art","To introduce a new sculpture professor"]},
+    {text:"Why does the speaker mention that \"it doesn't make sense to hire a new full-time professor\"?",choices:["To show that the administration values quality instruction","To emphasize the financial impracticality of continuing the program","To encourage more students to take sculpture classes","To justify the creation of a part-time teaching position"]}]},
+  {n:11,audio:"audio/11.wav",title:"Cafeteria Music",intro:"Listen to an announcement.",questions:[
+    {text:"What change will take place in university cafeterias next semester?",choices:["Cafeterias will begin serving healthier meals.","Cafeterias will play classical music during meals.","Cafeterias will extend their opening hours.","Cafeterias will host live concerts during lunch."]},
+    {text:"According to the announcement, what does Mary Dixon believe about students' lives?",choices:["They are stressful and fast-paced.","They are too focused on social activities.","They are less busy than before.","They are mostly unproductive."]}]},
+  {n:12,audio:"audio/12.wav",title:"Business Courses",intro:"Listen to an announcement.",questions:[
+    {text:"What is the main purpose of the announcement?",choices:["To describe a new internship requirement for business students","To inform students about new business courses","To explain how to apply for jobs after graduation","To announce a new scholarship for business students"]},
+    {text:"What can be inferred about the potential employment opportunities for students?",choices:["All students will automatically get a job at the company.","Students will be guaranteed high-paying positions.","Students may have a chance to get permanent employment at the company after graduation.","Students will have to pay for the work experience."]}]},
+  {n:13,audio:"audio/13.wav",title:"Dormitory Renovation",intro:"Listen to an announcement.",questions:[
+    {text:"Which of the following improvements are included in the renovation plan?",choices:["Bathrooms, lighting, and heating","New furniture, Wi-Fi, and security systems","Study rooms, gyms, and libraries","Kitchens, parking lots, and gardens"]},
+    {text:"What can be inferred about students' housing choices at Central College?",choices:["Most students prefer dormitories.","Students are unhappy with the campus food.","Students are indifferent between dorms and off-campus housing.","Many students currently prefer off-campus housing."]}]},
+  {n:14,audio:"audio/14.wav",title:"New Stadium",intro:"Listen to an announcement.",questions:[
+    {text:"What is one goal of building the new stadium mentioned by the official?",choices:["To reduce maintenance costs","To attract more top students","To replace an old library","To increase athletic team salaries"]},
+    {text:"Who will be able to use the new stadium?",choices:["Only students","Students and faculty","Students and alumni","Only professional athletes"]}]},
+  {n:15,audio:"audio/15.mp3",title:"Campus Health Event",intro:"Listen to an announcement.",questions:[
+    {text:"What is the main purpose of the announcement?",choices:["To publicize an on-campus health event","To announce new medical facilities","To advertise free medical consultations","To recruit volunteers for campus activities"]},
+    {text:"Why does the speaker mention the Recreation Center?",choices:["To introduce a new safety procedure","To compare it with other campus facilities","To direct students to the event location","To highlight recent renovations to the facility."]}]},
+  {n:16,audio:"audio/16.mp3",title:"Chess Competition",intro:"Listen to an announcement.",questions:[
+    {text:"What is the announcement about?",choices:["A weekly chess club meeting","An upcoming chess competition","A training session for beginner chess players","An awards ceremony for chess champions"]},
+    {text:"What will the winners receive as a prize?",choices:["Entry fee refunds","Trophies and medals","Scholarship opportunities","Bookstore gift cards."]}]},
+  {n:17,audio:"audio/17.mp3",title:"Food Event",intro:"Listen to an announcement.",questions:[
+    {text:"What is the main topic of the announcement?",choices:["A cooking competition","A fundraising activity","An upcoming festival","A food safety notice"]},
+    {text:"What does the speaker hope the listeners will do?",choices:["Join a cooking class","Volunteer for the event","Purchase international dishes","Experience different cuisines."]}]},
+  {n:18,audio:"audio/18.mp3",title:"Cultural Dinner Schedule",intro:"Listen to an announcement.",questions:[
+    {text:"Why does the speaker mention the university's homecoming event?",choices:["To highlight university traditions","To provide the reason for the postponement","To cancel the cultural dinner completely","To encourage students to attend both events"]},
+    {text:"What does the speaker hope the listeners will do?",choices:["Confirm their attendance","Bring international dishes","Prepare cultural presentations","Pass along the schedule change"]}]},
+  {n:19,audio:"audio/19.mp3",title:"Student Lounge Closure",intro:"Listen to an announcement.",questions:[
+    {text:"What is the reason for the closure of the student lounge?",choices:["A remodeling project","A safety inspection","A carpet installation","A cleaning operation"]},
+    {text:"Why does the speaker mention the Student Union Building?",choices:["To explain the purpose of recent renovations","To inform students about ongoing construction","To recommend an alternative space to students","To encourage students to explore different areas"]}]},
+  {n:20,audio:"audio/20.mp3",title:"Venue Change",intro:"Listen to an announcement.",questions:[
+    {text:"What is the reason for the change described in the announcement?",choices:["Budget constraints","High demand for the event","An unexpected renovation","An increase in participating companies"]},
+    {text:"Why does the speaker mention the university website?",choices:["To provide professional networking tips","To explain details about the venue change","To direct students to the registration platform","To post profiles of participating companies"]}]},
+  {n:21,audio:"audio/21.mp3",title:"Lounge Maintenance",intro:"Listen to an announcement.",questions:[
+    {text:"What is the reason for the lounge closure described in the announcement?",choices:["Budget constraints","Seasonal renovation","Electrical system maintenance","Regular cleaning"]},
+    {text:"Why does the speaker mention the South Building?",choices:["To explain the source of the electrical problem","To offer students an alternative location","To describe the maintenance schedule","To highlight a new campus facility"]}]},
+  {n:22,audio:"audio/22.mp3",title:"Volunteer Registration",intro:"Listen to an announcement.",questions:[
+    {text:"What does the speaker hope the listeners will do?",choices:["Discuss event management strategies","Promote the event to other clubs","Provide their names for attendance records","Register as volunteers for the event"]},
+    {text:"Why does the speaker mention the $10 voucher?",choices:["To motivate club members to commit their time","To announce a new partnership with the campus store","To explain the budget allocation to club members","To introduce new products available at the campus store"]}]},
+  {n:23,audio:"audio/23.mp3",title:"Practice Rooms",intro:"Listen to an announcement.",questions:[
+    {text:"What is the main topic of the announcement?",choices:["A new equipment policy","A change to booking procedures","An update on facility improvements","An expansion of the music department"]},
+    {text:"What can be inferred about the available practice rooms?",choices:["They require a fee to reserve.","They will likely be more crowded than usual","They are located in a different building.","They will be temporarily closed for cleaning"]}]},
+  {n:24,audio:"audio/24.mp3",title:"Research Showcase",intro:"Listen to an announcement.",questions:[
+    {text:"What is the main purpose of the announcement?",choices:["To advertise a campus job fair","To explain new research guidelines","To announce the opening of a research facility","To promote an academic showcase"]},
+    {text:"What can be inferred about the event?",choices:["It features foreign guest speakers","Attendance is mandatory for graduation.","Registration requires the advisor's approval","People from outside the university will be present"]}]},
+  {n:25,audio:"audio/25.mp3",title:"Wellness Center",intro:"Listen to an announcement.",questions:[
+    {text:"What is the main topic of the announcement?",choices:["A temporary facility closure","A free vaccination program","A wellness center relocation","A mandatory health screening"]},
+    {text:"What does the speaker hope the listeners will do?",choices:["Show up for the vaccination","Contact the wellness center","Volunteer in the east wing lobby","Make an appointment beforehand"]}]}
+];
+
+const academicItems = [
+  {
+    "n": 1,
+    "audio": "audio/academic1/01.wav",
+    "title": "Greek Kouros Statues",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What does the professor mainly discuss?",
+        "choices": [
+          "The development of Greek writing systems",
+          "The influence of Egyptian sculpture on early Greek art",
+          "The invention of marble carving in Egypt",
+          "The political role of Greek statues"
+        ]
+      },
+      {
+        "text": "What feature best distinguishes the kouros statues?",
+        "choices": [
+          "Their use of bright paint",
+          "Their large bronze heads",
+          "Their depiction of clothed male figures",
+          "Their life-size, male figure"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "audio": "audio/academic1/02.wav",
+    "title": "Sea Trout",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What are sea trout known for?",
+        "choices": [
+          "Living their entire lives in lakes",
+          "Changing color as they age",
+          "Returning to freshwater to spawn",
+          "Staying close to the coast their whole lives"
+        ]
+      },
+      {
+        "text": "When do sea trout typically enter the ocean?",
+        "choices": [
+          "As soon as they hatch",
+          "About a year after birth",
+          "Two to five years after birth",
+          "Right before spawning"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "audio": "audio/academic1/03.wav",
+    "title": "Gemstone Exploration",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "Why must exploration companies act quickly?",
+        "choices": [
+          "Because gemstones lose value if they remain underground too long",
+          "Because new technologies make mining more dangerous",
+          "Because they want to find new deposits before competitors do",
+          "Because governments limit how long they can explore"
+        ]
+      },
+      {
+        "text": "According to the lecture, what helps companies find gemstones successfully?",
+        "choices": [
+          "A combination of advanced technologies",
+          "Relying on traditional mining techniques",
+          "Using manual labor in remote areas",
+          "Waiting for gemstones to appear naturally on the surface"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "audio": "audio/academic1/04.wav",
+    "title": "Tornadoes",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is mentioned about the strength of tornadoes?",
+        "choices": [
+          "They can lift vehicles",
+          "They only cause minor damage",
+          "They mainly affect high-altitude areas",
+          "They cannot move heavy objects"
+        ]
+      },
+      {
+        "text": "What does the professor say about the size of tornadoes?",
+        "choices": [
+          "They all have the same diameter",
+          "They can be as wide as 1.6 kilometers",
+          "They are never wider than fifty meters",
+          "They are usually invisible until they touch the ground"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "audio": "audio/academic1/05.wav",
+    "title": "Bat Parasites",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "When are bat parasites most likely to bite humans or other animals?",
+        "choices": [
+          "When they are hungry",
+          "When bats are unavailable as hosts",
+          "During the winter months",
+          "After they reproduce"
+        ]
+      },
+      {
+        "text": "Where are bat parasites most often found?",
+        "choices": [
+          "In damp soil near caves",
+          "In areas where bats make their homes",
+          "On the bodies of birds and rodents",
+          "In open fields and forests"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "audio": "audio/academic1/06.wav",
+    "title": "The Telegraph",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is mentioned about the early telegraph?",
+        "choices": [
+          "It used electromagnetism to transmit signals",
+          "It produced written messages using dots and dashes burned into paper",
+          "It allowed voice communication over long distances",
+          "It sent messages through radio waves"
+        ]
+      },
+      {
+        "text": "What improvement did Samuel F. B. Morse make to the telegraph?",
+        "choices": [
+          "He replaced electricity with sound vibrations",
+          "He made it smaller and portable",
+          "He used electromagnetism instead of simple electrical sparks",
+          "He changed the paper to metal plates"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "audio": "audio/academic1/07.wav",
+    "title": "Free Market Theory",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main idea of the lecture?",
+        "choices": [
+          "How government policies influence trade",
+          "The historical development of free market theory",
+          "The dangers of unregulated economies",
+          "The origins of the French economy"
+        ]
+      },
+      {
+        "text": "According to the lecture, what did supporters of the free market believe?",
+        "choices": [
+          "Governments should regulate prices and wages",
+          "Trade should be controlled by royal authorities",
+          "Prices should be set by buyers and sellers",
+          "Only wealthy nations could benefit from free markets"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "audio": "audio/academic1/08.wav",
+    "title": "Dolphins",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main topic of the lecture?",
+        "choices": [
+          "The physical adaptations of dolphins",
+          "The feeding habits of marine mammals",
+          "The intelligence and unusual behaviors of dolphins",
+          "The history of dolphin research"
+        ]
+      },
+      {
+        "text": "What social behavior do dolphins often show toward humans?",
+        "choices": [
+          "Avoiding human contact",
+          "Acting aggressively",
+          "Playing and interacting with swimmers",
+          "Following fishing boats for food"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "audio": "audio/academic1/09.wav",
+    "title": "Fetal Voice Recognition",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What method did Dr. Barbara Kisilevsky use in her 2003 study?",
+        "choices": [
+          "Observing how infants moved when they heard music",
+          "Recording the brain waves of sleeping babies",
+          "Playing recordings of mothers and strangers",
+          "Having mothers speak directly to their babies after birth"
+        ]
+      },
+      {
+        "text": "What did the change in fetal heart rate suggest?",
+        "choices": [
+          "The fetuses were anxious or uncomfortable",
+          "The fetuses recognized their mothers' voices",
+          "The poem reading helped the fetuses learn language",
+          "The fetuses preferred unfamiliar voices"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "audio": "audio/academic1/10.wav",
+    "title": "Tundra Regions",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "How do animals survive in tundra regions?",
+        "choices": [
+          "By migrating to lower altitudes in winter",
+          "By developing extra layers of fat",
+          "By storing water in their bodies",
+          "By hibernating for most of the year"
+        ]
+      },
+      {
+        "text": "Where is alpine tundra found?",
+        "choices": [
+          "Only near the North Pole",
+          "Worldwide at high altitudes",
+          "Only in the northern hemisphere",
+          "On islands in tropical oceans"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "audio": "audio/academic1/11.wav",
+    "title": "Chinese Cultural Influence",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "According to the professor, why did neighboring countries adopt Chinese cultural elements?",
+        "choices": [
+          "They admired Chinese civilization",
+          "They were forced to do so through invasion",
+          "They wished to convert to Chinese religions completely",
+          "They lacked their own written language"
+        ]
+      },
+      {
+        "text": "What effect did Confucian thought have on East Asia?",
+        "choices": [
+          "It weakened social hierarchies",
+          "It led to the decline of Buddhism",
+          "It became the dominant social and political philosophy",
+          "It was rejected in favor of Taoism"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "audio": "audio/academic1/12.wav",
+    "title": "Painting Surfaces",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main topic of the lecture?",
+        "choices": [
+          "The history of Renaissance artists",
+          "The development of painting techniques over time",
+          "The evolution of materials used for painting surfaces",
+          "The invention of photography"
+        ]
+      },
+      {
+        "text": "What problem did Renaissance artists have with canvases?",
+        "choices": [
+          "The paint faded easily on them",
+          "The texture affected the appearance of the painting",
+          "The canvases tore too easily",
+          "They were heavier than wood panels"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "audio": "audio/academic1/13.wav",
+    "title": "Mountain Timberlines",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main topic of the talk?",
+        "choices": [
+          "The different kinds of trees that grow in mountain regions",
+          "The causes and characteristics of mountain timberlines",
+          "The effects of wind on mountain vegetation",
+          "The reasons trees grow faster in sunlight"
+        ]
+      },
+      {
+        "text": "Which of the following is not mentioned as a factor that affects the timberline?",
+        "choices": [
+          "Temperature",
+          "Amount of sunlight",
+          "Soil nutrients",
+          "Wind direction"
+        ]
+      },
+      {
+        "text": "Why can the timberline differ on different sides of the same mountain?",
+        "choices": [
+          "Some sides receive more sunlight than others",
+          "The soil composition varies greatly",
+          "The air is thicker on one side",
+          "One side has more animal activity"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "audio": "audio/academic1/14.wav",
+    "title": "Early U.S. Roads",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main topic of the lecture?",
+        "choices": [
+          "The military strategies used in the War of 1812",
+          "The history of stagecoach transportation",
+          "The early development of roads in the United States",
+          "Albert Gallatin's political career"
+        ]
+      },
+      {
+        "text": "Why did Albert Gallatin's proposal for road construction fail?",
+        "choices": [
+          "Congress did not approve enough votes for it",
+          "The president opposed government-funded projects",
+          "There was not enough labor to build the roads",
+          "The War of 1812 delayed the plan"
+        ]
+      },
+      {
+        "text": "What eventually happened to most turnpikes?",
+        "choices": [
+          "They were abandoned after the war",
+          "They were expanded into railways",
+          "They were taken over by state highway departments",
+          "They were destroyed and rebuilt as new roads"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "audio": "audio/academic1/15.wav",
+    "title": "Bird Migration",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main topic of the lecture?",
+        "choices": [
+          "How environmental changes affect bird reproduction",
+          "The different types of migratory birds",
+          "How birds navigate and what drives their migration",
+          "The evolution of bird anatomy"
+        ]
+      },
+      {
+        "text": "What did experiments with indigo buntings show?",
+        "choices": [
+          "Birds cannot fly in enclosed spaces",
+          "Indigo buntings rely on star patterns to navigate",
+          "Birds are guided by magnetic fields in their beaks",
+          "Cloud cover prevents birds from traveling at night"
+        ]
+      },
+      {
+        "text": "What evidence supports the magnetic compass theory?",
+        "choices": [
+          "Birds have small amounts of magnetic material in their bodies",
+          "Birds change direction when the wind shifts",
+          "Birds fly in random patterns under cloud cover",
+          "Birds prefer to travel during daylight"
+        ]
+      },
+      {
+        "text": "What conclusion do scientists draw about migration based on zugunruhe?",
+        "choices": [
+          "Migration behavior must be taught by older birds",
+          "Migration is a learned response to seasonal change",
+          "Migration is an innate instinct in birds",
+          "Migration depends entirely on the presence of food"
+        ]
+      }
+    ]
+  }
+];
+
+const campusItems = [
+  {
+    "n": 1,
+    "audio": "audio/campus/01.wav",
+    "title": "School Grants",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "According to the woman, why might cutting school grants help students?",
+        "choices": [
+          "It allows money to be used everyone",
+          "It gives students more chances to study abroad",
+          "It reduces tuition for all students",
+          "It increases salaries for professors"
+        ]
+      },
+      {
+        "text": "What condition does the woman mention for getting a government grant?",
+        "choices": [
+          "Being poor enough",
+          "Having good grades",
+          "Living on campus",
+          "Participating in sports"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "audio": "audio/campus/02.wav",
+    "title": "Art Books Policy",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "Why does the man understand the new policy?",
+        "choices": [
+          "He prefers reading digital copies of art books",
+          "He noticed that art books had food and drink stains",
+          "He likes to study at home instead of the library",
+          "He thinks the library should close"
+        ]
+      },
+      {
+        "text": "How will the library help students study art books under the new policy?",
+        "choices": [
+          "By providing copies of the books online",
+          "By allowing students to take books home for one day",
+          "By providing tables where students can study the books",
+          "By giving students smaller, lighter books"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "audio": "audio/campus/03.wav",
+    "title": "Electronic Bulletin Boards",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "Why is the woman pleased about the new campus policy?",
+        "choices": [
+          "She thinks the posters were informative",
+          "She prefers electronic bulletin boards",
+          "She doesn’t like how cluttered the campus looked with posters",
+          "She wants more posters around campus"
+        ]
+      },
+      {
+        "text": "What is the man’s main complaint about registering on the website?",
+        "choices": [
+          "It’s unsafe to provide personal information",
+          "It’s time-consuming, and he had trouble with his password",
+          "The website often crashes when posting messages",
+          "Registration requires paying a fee"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "audio": "audio/campus/04.wav",
+    "title": "Exercise Requirement",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "What does the letter in the school newspaper suggest?",
+        "choices": [
+          "That the school should make sports mandatory",
+          "That the library should be expanded",
+          "That gym fees should be increased",
+          "That students should work on campus projects"
+        ]
+      },
+      {
+        "text": "Why does the man think the school shouldn’t spend money on forcing students to exercise?",
+        "choices": [
+          "The gym is too crowded",
+          "Students are already exercising in other ways",
+          "He doesn’t like exercising himself",
+          "The library is overcrowded"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "audio": "audio/campus/05.wav",
+    "title": "University Radio",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "Why does the woman think the change is unnecessary?",
+        "choices": [
+          "Students already use the university radio frequently",
+          "The radio is not a major source of information for students",
+          "The radio has too many technical problems",
+          "The radio only broadcasts music"
+        ]
+      },
+      {
+        "text": "What does the woman say students do for entertainment between classes?",
+        "choices": [
+          "Listen to the radio",
+          "Watch TV in dorms",
+          "Go online to stream music or shows",
+          "Attend live campus events"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "audio": "audio/campus/06.wav",
+    "title": "Graduation Ceremony",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "What change is the school planning for graduation?",
+        "choices": [
+          "Only a small ceremony with selected students",
+          "Two graduation ceremonies for different groups of students",
+          "One long ceremony for all students",
+          "No graduation ceremony at all"
+        ]
+      },
+      {
+        "text": "How do the students suggest solving the hall size problem?",
+        "choices": [
+          "Move the ceremony outside",
+          "Limit the number of guests each student can invite",
+          "Use two halls at the same time",
+          "Build a new hall"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "audio": "audio/campus/07.wav",
+    "title": "Academic Advisors",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "What underlying assumption does the male student make about the role of advisors?",
+        "choices": [
+          "Advisors are only useful for students with poor grades",
+          "Advisors are mainly responsible for handling scheduling problems",
+          "Advisors provide guidance that cannot be fully replaced by self-study online",
+          "Advisors should focus on extracurricular activities"
+        ]
+      },
+      {
+        "text": "What can be inferred about students who have trouble scheduling meetings with advisors?",
+        "choices": [
+          "They don’t care about graduation requirements",
+          "They prefer reading the website",
+          "They likely wait until the last minute to make appointments",
+          "They usually have bad grades"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "audio": "audio/campus/08.wav",
+    "title": "Technology Upgrades",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "What can be inferred about how the woman feels about frequent technology upgrades?",
+        "choices": [
+          "She enjoys buying the latest technology every year.",
+          "She thinks technology updates are usually free.",
+          "She believes upgrades are unnecessary because devices never break.",
+          "She worries that students will spend a lot replacing devices frequently."
+        ]
+      },
+      {
+        "text": "What can be inferred about the woman’s study habits?",
+        "choices": [
+          "She prefers digital tools for note-taking.",
+          "She rarely studies or takes notes.",
+          "She values writing notes and highlighting in physical books.",
+          "She primarily reads textbooks online."
+        ]
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "audio": "audio/campus/09.wav",
+    "title": "Music Practice Rooms",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "Why do students sometimes practice in their dorm rooms?",
+        "choices": [
+          "They prefer dorm rooms to the music building",
+          "They don’t want to go to the music building",
+          "Dorm rooms have better acoustics",
+          "There is no space available in the music building"
+        ]
+      },
+      {
+        "text": "What problem does the man highlight about the current music building schedule?",
+        "choices": [
+          "Limited time slots make it hard to practice before concerts",
+          "Too many instruments are broken",
+          "Students are not practicing enough",
+          "The building is too far from the dorms"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "audio": "audio/campus/10.wav",
+    "title": "Old Bicycles",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "How does the woman feel about the removal of old bicycles?",
+        "choices": [
+          "She disagrees and thinks it’s unfair",
+          "She supports it because it will make parking easier",
+          "She is worried about damaging bikes",
+          "She doesn’t think it will solve the problem"
+        ]
+      },
+      {
+        "text": "What solution does the woman suggest to avoid problems for bicycle owners?",
+        "choices": [
+          "Give owners two weeks’ notice before removing bikes",
+          "Allow students to lock bikes to fences",
+          "Sell old bicycles to fund new racks",
+          "Create larger bicycle racks"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "audio": "audio/campus/11.wav",
+    "title": "Parking Lot Repairs",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "What is the main reason Eric’s proposal is considered beneficial?",
+        "choices": [
+          "Construction during summer avoids interfering with students and professors",
+          "It reduces the cost of parking lot repairs",
+          "It increases the number of parking spaces",
+          "It prevents snow from accumulating in the parking lots"
+        ]
+      },
+      {
+        "text": "Why did the parking lot repairs take longer than expected?",
+        "choices": [
+          "The construction crew was inexperienced",
+          "Snowstorms forced repeated work stoppages",
+          "The university delayed the project intentionally",
+          "Students used the lots during construction"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "audio": "audio/campus/12.wav",
+    "title": "Break Bus Service",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "How does the man justify that running the bus service won’t cause problems on campus?",
+        "choices": [
+          "Campus traffic is light during breaks",
+          "The university has many buses available",
+          "Students don’t need to go anywhere during breaks",
+          "The buses will only operate at night"
+        ]
+      },
+      {
+        "text": "What assumption do both speakers make about student travel during breaks?",
+        "choices": [
+          "Most students will drive their own cars",
+          "Few students remain on campus, mostly for exams or library/gym visits",
+          "Students will mostly travel to off-campus jobs",
+          "Students do not need transportation at all"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "audio": "audio/campus/13.wav",
+    "title": "Tutor Program",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "What can be inferred about the tutors in this program?",
+        "choices": [
+          "They are most likely older students in the same major",
+          "They are professors from the department",
+          "They are hired from outside the university",
+          "They are volunteers with no experience"
+        ]
+      },
+      {
+        "text": "What do both speakers say they had trouble with when they were new students?",
+        "choices": [
+          "Finding friends",
+          "Managing money",
+          "Knowing how to study effectively",
+          "Choosing classes"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "audio": "audio/campus/14.wav",
+    "title": "Auditing Classes",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "According to the woman, how could auditing classes affect class discussions?",
+        "choices": [
+          "Discussions would become more advanced",
+          "Students would participate more equally",
+          "Discussions would slow down because of unprepared students",
+          "Professors would be able to cover more material"
+        ]
+      },
+      {
+        "text": "What does the woman mean when she says, “All these little things add up and require the professor’s attention”?",
+        "choices": [
+          "Small tasks for auditing students can create significant extra work overall",
+          "Professors should not have to pay attention to auditing students",
+          "Minor details don’t matter in university teaching",
+          "Professors enjoy doing extra tasks for students"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "audio": "audio/campus/15.wav",
+    "title": "Laptops in Class",
+    "intro": "Listen to a campus life conversation.",
+    "questions": [
+      {
+        "text": "What is the boy’s main argument against using laptops in class?",
+        "choices": [
+          "They would make the classroom too noisy",
+          "Students would become distracted and not pay attention",
+          "The Internet connection would be unreliable",
+          "Professors wouldn’t know how to use technology"
+        ]
+      },
+      {
+        "text": "What does the boy mean when he says, “It wouldn’t be useful as a teaching tool if only some students could follow along”?",
+        "choices": [
+          "The use of laptops would be ineffective unless everyone could participate equally",
+          "Professors should assign more online work outside of class",
+          "Students should take turns sharing laptops",
+          "Internet-based learning is more effective than in-person lectures"
+        ]
+      }
+    ]
+  }
+];
+
+const academic2Items = [
+  {
+    "n": 1,
+    "audio": "audio/academic2/01.wav",
+    "title": "Prohibition",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What was a main reason the Temperance Movement supported Prohibition?",
+        "choices": [
+          "To promote social equality and wealth distribution",
+          "To encourage industrial modernization",
+          "To support principles of moderation and moral discipline",
+          "To protect government tax revenue"
+        ]
+      },
+      {
+        "text": "According to the passage, what was one significant consequence of the Eighteenth Amendment?",
+        "choices": [
+          "Alcohol consumption permanently decreased",
+          "Criminal organizations benefitted financially from illegal alcohol trade",
+          "The Progressive Movement lost public support",
+          "The U.S. government strengthened its ability to regulate drinking"
+        ]
+      },
+      {
+        "text": "What does the passage imply about the overall success of Prohibition?",
+        "choices": [
+          "It completely achieved its original goals",
+          "It was unpopular from the beginning",
+          "It achieved some initial success but ultimately failed",
+          "It permanently changed American drinking habits"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "audio": "audio/academic2/02.wav",
+    "title": "Advertising and Children",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "According to the passage, why are children particularly vulnerable to advertising?",
+        "choices": [
+          "They are more interested in television than adults",
+          "They lack the cognitive ability to recognize persuasive intent",
+          "They prefer fantasy characters over real-life models",
+          "They receive more advertisements than adults"
+        ]
+      },
+      {
+        "text": "What does the APA study suggest about the psychological impact of advertising on children?",
+        "choices": [
+          "It encourages children to eat healthier foods",
+          "It improves children’s creativity and imagination",
+          "It makes children more vulnerable to emotional pressure from ads",
+          "It helps children distinguish reality from exaggeration"
+        ]
+      },
+      {
+        "text": "What larger social effect does advertising reportedly have on children, according to the passage?",
+        "choices": [
+          "It encourages academic competitiveness",
+          "It leads to increased family communication",
+          "It promotes long-term consumer loyalty",
+          "It fosters materialistic values"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "audio": "audio/academic2/03.wav",
+    "title": "Sociobiology",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the primary purpose of sociobiology according to the passage?",
+        "choices": [
+          "To classify different species of animals",
+          "To explain how animals adapt physically to their environment",
+          "To analyze how social behavior provides evolutionary advantages",
+          "To compare human and animal intelligence"
+        ]
+      },
+      {
+        "text": "What can be inferred about the role of hierarchy in animal social groups mentioned in the passage?",
+        "choices": [
+          "It prevents cooperation among members.",
+          "It is unnecessary for the group’s survival.",
+          "It helps maintain order and supports survival.",
+          "It is only useful for insects, not mammals."
+        ]
+      },
+      {
+        "text": "What organizational feature do wolf packs and bee colonies share according to the passage?",
+        "choices": [
+          "Both allow every member to reproduce freely",
+          "Both rely on structured roles that support group survival",
+          "Both consist of the same number of members",
+          "Both survive without leadership hierarchy"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "audio": "audio/academic2/04.wav",
+    "title": "Llamas and the Incas",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What does the passage suggest about the historical relationship between the Incas and llamas?",
+        "choices": [
+          "Llamas were only valued as pets",
+          "The Incas relied heavily on llamas for multiple essential needs",
+          "Llamas were rarely used because they were difficult to train",
+          "The Incas used llamas only after European influence"
+        ]
+      },
+      {
+        "text": "According to the passage, which of the following was NOT a use of llamas?",
+        "choices": [
+          "Providing leather for clothing",
+          "Serving as a transportation animal",
+          "Supplying wool for textiles",
+          "Being used as riding animals for long-distance travel"
+        ]
+      },
+      {
+        "text": "What can be inferred about why llamas were practical for the Incas?",
+        "choices": [
+          "They were faster than most other animals",
+          "They required complex training",
+          "They could efficiently carry loads over long distances",
+          "They were primarily used for decoration"
+        ]
+      },
+      {
+        "text": "What is the primary purpose of the passage?",
+        "choices": [
+          "To argue that llamas are superior to other animals",
+          "To explain why llamas disappeared from North America",
+          "To describe how llamas contributed to Incan civilization",
+          "To compare llamas to modern transportation methods"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "audio": "audio/academic2/05.wav",
+    "title": "Moon Formation Theories",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "According to the passage, what problem exists with the fission theory?",
+        "choices": [
+          "It cannot explain why the Moon is solid rock",
+          "It incorrectly claims the Moon formed from space debris",
+          "The theory requires the Moon to orbit along Earth’s equator, which it does not",
+          "Scientists believe Earth never rotated fast enough"
+        ]
+      },
+      {
+        "text": "What is the main idea of the third theory discussed in the passage?",
+        "choices": [
+          "The Moon slowly developed from volcanic eruptions on Earth",
+          "A smaller planet collided with Earth, and debris formed the Moon",
+          "The Moon formed at the same time as Earth with identical composition",
+          "The Moon was formed deep within Earth’s core"
+        ]
+      },
+      {
+        "text": "According to the passage, what advantage does the giant impact theory offer?",
+        "choices": [
+          "It explains why the Moon has metal similar to Earth’s core",
+          "It supports the idea that the Moon was formed from biological material",
+          "It explains why the Moon is made mostly of rocky material rather than dense metals",
+          "It proves the Moon was originally a captured comet"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "audio": "audio/academic2/06.wav",
+    "title": "Origin of Life",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main focus of the passage?",
+        "choices": [
+          "The ways in which the Earth’s atmosphere has changed over time",
+          "The main scientific theories about how life may have originated",
+          "The differences between inorganic and organic chemical compounds",
+          "The role of DNA in the development of complex organisms"
+        ]
+      },
+      {
+        "text": "According to the passage, what did the Miller-Urey experiment demonstrate?",
+        "choices": [
+          "Organic compounds can only be formed in outer space",
+          "DNA can naturally develop in primitive atmospheric conditions",
+          "Lightning and primitive gases could form organic compounds",
+          "Prokaryotic cells evolved directly into multicellular organisms"
+        ]
+      },
+      {
+        "text": "According to the passage, which of the following is NOT mentioned as a challenge in explaining the origin of life?",
+        "choices": [
+          "Organic compounds alone cannot account for the creation of living organisms",
+          "No experiment has completely proven how life actually began",
+          "Scientists disagree on whether life started on Earth or elsewhere",
+          "Miller and Urey successfully created living microorganisms in a lab"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "audio": "audio/academic2/07.wav",
+    "title": "Printed Materials",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main focus of the passage?",
+        "choices": [
+          "The invention process of the first printing press",
+          "The economic problems faced by early printing companies",
+          "How printed materials gradually became popular and widespread",
+          "The decline of traditional bookmaking in Europe"
+        ]
+      },
+      {
+        "text": "According to the passage, why did the printing press not have an immediate major impact?",
+        "choices": [
+          "The technology was not reliable at first",
+          "Very few people could read at the time",
+          "Printed materials were too expensive for most people",
+          "Governments banned the printing of new ideas"
+        ]
+      },
+      {
+        "text": "Why does the author mention the telegraph?",
+        "choices": [
+          "To explain why newspapers became more exciting",
+          "To show how communication helped expand printed media",
+          "To illustrate the technological decline of handwritten letters",
+          "To argue that the telegraph replaced printed newspapers"
+        ]
+      },
+      {
+        "text": "What can be inferred about penny newspapers?",
+        "choices": [
+          "They targeted wealthy and educated readers",
+          "They were unsuccessful because people preferred serious journals",
+          "They gained popularity due to affordability and entertaining content",
+          "They failed because advertisements discouraged readers"
+        ]
+      },
+      {
+        "text": "Which of the following is NOT mentioned as a characteristic of dime novels?",
+        "choices": [
+          "They were inexpensive",
+          "They contained sensational adventure stories",
+          "They helped expand the fiction market",
+          "They were mostly produced in Europe"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "audio": "audio/academic2/08.wav",
+    "title": "Competition in Birds",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What can be inferred about weaker Willow Warblers when population density becomes high?",
+        "choices": [
+          "They adapt physically to survive in harsher climates.",
+          "They are unable to reproduce successfully.",
+          "They are pushed into environments that are not ideal for breeding.",
+          "They migrate to other countries in search of better habitats."
+        ]
+      },
+      {
+        "text": "Why does the author mention the tropical hummingbird?",
+        "choices": [
+          "To show how birds cooperate to share nectar sources",
+          "To provide evidence that intraspecific competition can lead to aggressive territorial behavior",
+          "To demonstrate that birds rarely compete with members of their own species",
+          "To explain how birds defend themselves from predators"
+        ]
+      },
+      {
+        "text": "Based on the passage, what is most likely to happen if two species compete intensely for limited resources for a long period of time?",
+        "choices": [
+          "Both species will eventually adapt and thrive together.",
+          "The stronger species may survive while the weaker one disappears.",
+          "Competition will gradually decrease on its own.",
+          "The two species will merge into a single species."
+        ]
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "audio": "audio/academic2/09.wav",
+    "title": "Lithosphere and Asthenosphere",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main focus of the passage?",
+        "choices": [
+          "The causes of earthquakes around the world",
+          "The structure and characteristics of two layers",
+          "The process of how mountains are formed",
+          "The movement of tectonic plates in different continents"
+        ]
+      },
+      {
+        "text": "According to the passage, why is the lithosphere divided into large plates?",
+        "choices": [
+          "Because it is heated by the asthenosphere",
+          "Because it is extremely flexible",
+          "Because it becomes brittle and rigid over time",
+          "Because it is constantly melting"
+        ]
+      },
+      {
+        "text": "What can be inferred about the asthenosphere from the passage?",
+        "choices": [
+          "It prevents the lithosphere from moving.",
+          "It helps the plates move because it is softer and partially molten.",
+          "It is colder than the lithosphere.",
+          "It is thinner than the lithosphere."
+        ]
+      },
+      {
+        "text": "Why does the passage compare the lithosphere to ships on a slow-moving river?",
+        "choices": [
+          "To explain why the lithosphere is fragile",
+          "To show how quickly the lithosphere moves",
+          "To illustrate how the lithosphere floats smoothly over the asthenosphere",
+          "To describe how the asthenosphere melts the lithosphere"
+        ]
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "audio": "audio/academic2/10.wav",
+    "title": "Research Study Types",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the primary focus of the passage?",
+        "choices": [
+          "The economic impact of medical research",
+          "Differences between experimental and observational studies",
+          "Comparison between cross-sectional and longitudinal studies",
+          "Ways to improve population health studies"
+        ]
+      },
+      {
+        "text": "What can cross-sectional studies NOT clearly determine?",
+        "choices": [
+          "Frequency of a disease",
+          "Characteristics of a population",
+          "Possible associations between variables",
+          "Cause-and-effect relationships"
+        ]
+      },
+      {
+        "text": "In the example of smoking and lung disease, what does a cross-sectional study do?",
+        "choices": [
+          "Observes people over many years",
+          "Measures smoking exposure and disease occurrence at the same time",
+          "Experiments by forcing subjects to smoke",
+          "Tracks only non-smokers"
+        ]
+      },
+      {
+        "text": "What is one key feature of longitudinal studies?",
+        "choices": [
+          "They are always inexpensive.",
+          "They collect data at only one point in time.",
+          "They follow the same subjects over a long period.",
+          "They only examine health-related topics."
+        ]
+      },
+      {
+        "text": "Why are longitudinal studies valuable for studying child behavior?",
+        "choices": [
+          "They can directly manipulate children’s environment.",
+          "They allow researchers to see how early behavior changes over time.",
+          "They require only one simple survey.",
+          "They eliminate the need for external variables."
+        ]
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "audio": "audio/academic2/11.wav",
+    "title": "Insomnia",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main purpose of the passage?",
+        "choices": [
+          "To argue that insomnia is mainly caused by technology",
+          "To explain types, causes, and consequences of insomnia",
+          "To describe how sleep medication is developed",
+          "To compare insomnia with other sleep disorders"
+        ]
+      },
+      {
+        "text": "Which of the following is TRUE about acute insomnia?",
+        "choices": [
+          "It usually lasts more than a month.",
+          "It is mainly caused by emotional trauma.",
+          "It often resolves on its own without treatment.",
+          "It permanently damages the immune system."
+        ]
+      },
+      {
+        "text": "What can be inferred about chronic insomnia?",
+        "choices": [
+          "It can easily be treated with short-term medication.",
+          "It results only from environmental conditions.",
+          "It is closely related to a person’s mental or physical condition.",
+          "It has little long-term effect on human health."
+        ]
+      },
+      {
+        "text": "Why does the author mention hormones, immune system, and cardiovascular health?",
+        "choices": [
+          "To show that insomnia mainly affects emotional health",
+          "To provide evidence of the serious consequences of long-term sleep loss",
+          "To suggest medical treatments for insomnia",
+          "To compare insomnia with other illnesses"
+        ]
+      }
+    ]
+  }
+];
+
+const academicExtraItems = [
+  {
+    "n": 1,
+    "audio": "audio/academic-extra/01.wav",
+    "title": "Sleep and Motor Skills",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main purpose of the lecture?",
+        "choices": [
+          "To explain why students should study all night before exams",
+          "To describe an experiment showing the effect of sleep on motor skills",
+          "To compare different methods of improving typing speed",
+          "To criticize students who do not get enough sleep"
+        ]
+      },
+      {
+        "text": "According to the lecture, what happened to the group that slept for 8 hours?",
+        "choices": [
+          "They showed no improvement in their performance.",
+          "They became slower but more accurate.",
+          "They improved both their speed and accuracy.",
+          "They forgot how to type the number sequence."
+        ]
+      },
+      {
+        "text": "What can be inferred from the results of the experiment?",
+        "choices": [
+          "Practicing longer is more important than sleeping.",
+          "Sleep plays an important role in improving performance.",
+          "Typing numbers is easier in the morning than in the evening.",
+          "Eight hours of sleep is too much for most people."
+        ]
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "audio": "audio/academic-extra/02.wav",
+    "title": "Lungfish Dormancy",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main purpose of the lecture?",
+        "choices": [
+          "To compare hibernation patterns of different mammals",
+          "To explain how lungfish survive extremely dry conditions",
+          "To describe climate conditions in tropical regions",
+          "To explain why freshwater fish cannot survive droughts"
+        ]
+      },
+      {
+        "text": "According to the lecture, why do shallow lakes dry up in certain regions?",
+        "choices": [
+          "Because animals consume too much water",
+          "Because there is little rainfall throughout the year",
+          "Because of intense solar radiation, especially in summer",
+          "Because underground water sources disappear"
+        ]
+      },
+      {
+        "text": "What happens to lungfish when they enter dormancy?",
+        "choices": [
+          "They migrate to deeper lakes.",
+          "Their metabolism slows significantly.",
+          "They begin to eat more food.",
+          "Their breathing rate increases."
+        ]
+      },
+      {
+        "text": "What can be inferred about lungfish from the lecture?",
+        "choices": [
+          "They depend entirely on water to breathe.",
+          "They cannot survive longer than a few months without food.",
+          "They are well adapted to extreme environmental conditions.",
+          "They prefer dry environments to wet ones."
+        ]
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "audio": "audio/academic-extra/03.wav",
+    "title": "Jackson Pollock",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main purpose of the lecture?",
+        "choices": [
+          "To criticize abstract expressionism",
+          "To describe Jackson Pollock’s unique painting style and technique",
+          "To compare different modern artists",
+          "To explain why large canvases became popular"
+        ]
+      },
+      {
+        "text": "Why did Pollock paint his canvases on the floor?",
+        "choices": [
+          "Because he did not own an easel",
+          "Because it was cheaper to work that way",
+          "Because it allowed him to move freely around the painting",
+          "Because other artists told him to do so"
+        ]
+      },
+      {
+        "text": "How did Pollock create his drip technique?",
+        "choices": [
+          "He poured buckets of paint directly onto the canvas.",
+          "He pressed the brush firmly against the canvas.",
+          "He held a brush or stick above the canvas and let paint fall.",
+          "He used machines to spray paint automatically."
+        ]
+      },
+      {
+        "text": "What can be inferred about Pollock’s “all-over” paintings?",
+        "choices": [
+          "They focus on a single central image.",
+          "They emphasize movement created by gestures.",
+          "They contain realistic depictions of people.",
+          "They leave large parts of the canvas empty."
+        ]
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "audio": "audio/academic-extra/04.wav",
+    "title": "Technical Incapacity",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main purpose of the lecture?",
+        "choices": [
+          "To criticize engineers who write poorly",
+          "To explain the concept of technical incapacity",
+          "To compare Shakespearean literature and modern literature",
+          "To describe problems in phone manufacturing companies"
+        ]
+      },
+      {
+        "text": "Why couldn’t the professor teach modern English literature?",
+        "choices": [
+          "He disliked his students.",
+          "He was not qualified to teach literature.",
+          "He focused only on Shakespeare’s era and ignored modern literature.",
+          "The university did not allow him to teach other subjects."
+        ]
+      },
+      {
+        "text": "What problem occurred when engineers wrote the user manuals?",
+        "choices": [
+          "The manuals were too short.",
+          "The manuals were full of technical jargon and difficult to understand.",
+          "The manuals contained incorrect information.",
+          "The engineers refused to complete the manuals."
+        ]
+      },
+      {
+        "text": "What can be inferred about technical incapacity?",
+        "choices": [
+          "It happens when people specialize too narrowly in one field.",
+          "It only affects engineers.",
+          "It is caused by a lack of education.",
+          "It makes people experts in many areas."
+        ]
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "audio": "audio/academic-extra/05.wav",
+    "title": "Fixed Action Patterns",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main purpose of the lecture?",
+        "choices": [
+          "To compare human habits with animal instincts",
+          "To explain the characteristics of fixed action patterns in animals",
+          "To describe territorial behavior in fish",
+          "To discuss parenting behaviors in birds"
+        ]
+      },
+      {
+        "text": "According to the lecture, what triggers the stickleback fish’s aggressive behavior?",
+        "choices": [
+          "The presence of another fish",
+          "The size of the object",
+          "The red color",
+          "The smell of the water"
+        ]
+      },
+      {
+        "text": "Why does the professor mention removing the egg in front of the graylag goose?",
+        "choices": [
+          "To show that geese are not intelligent animals",
+          "To demonstrate that the behavior continues once triggered",
+          "To explain how birds protect their nests",
+          "To compare geese with other bird species"
+        ]
+      },
+      {
+        "text": "What can be inferred about fixed action patterns?",
+        "choices": [
+          "Animals can easily stop them once they begin.",
+          "They are learned behaviors developed over time.",
+          "They are automatic responses to specific stimuli.",
+          "They only occur during breeding seasons."
+        ]
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "audio": "audio/academic-extra/06.wav",
+    "title": "Product Positioning",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main purpose of the lecture?",
+        "choices": [
+          "To explain why low prices always increase sales",
+          "To describe a successful example of product positioning",
+          "To compare different hiking boot brands",
+          "To discuss the importance of market research methods"
+        ]
+      },
+      {
+        "text": "Why were the initial test-market sales unsatisfactory?",
+        "choices": [
+          "The boots were too expensive.",
+          "The boots were not available in enough stores.",
+          "Consumers cared more about quality than price.",
+          "The marketing campaign focused too much on durability."
+        ]
+      },
+      {
+        "text": "Why did the professor mention that the company raised the price?",
+        "choices": [
+          "To show that the company wanted to reduce production costs",
+          "To demonstrate how the product was repositioned as high-end",
+          "To criticize the company’s marketing strategy",
+          "To explain why customers prefer expensive products"
+        ]
+      },
+      {
+        "text": "What can be inferred about the consumers in this market?",
+        "choices": [
+          "They are mainly interested in finding the cheapest option.",
+          "They prefer fashionable boots over durable ones.",
+          "They are willing to pay more for products that meet their needs.",
+          "They do not respond to advertising campaigns."
+        ]
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "audio": "audio/academic-extra/07.wav",
+    "title": "False Signaling",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main purpose of the lecture?",
+        "choices": [
+          "To explain how insects communicate during mating",
+          "To describe dangerous animals in Australia",
+          "To illustrate the concept of false signaling with examples",
+          "To compare predatory insects and snakes"
+        ]
+      },
+      {
+        "text": "How does the katydid attract the male cicada?",
+        "choices": [
+          "By imitating the sound of a male cicada",
+          "By producing clicking sounds that mimic a receptive female",
+          "By releasing a special scent",
+          "By attacking immediately after hearing the cicada"
+        ]
+      },
+      {
+        "text": "Why does the professor describe the death adder’s tail movement?",
+        "choices": [
+          "To show how snakes defend themselves",
+          "To explain how false signaling helps predators capture prey",
+          "To compare snake behavior with insect behavior",
+          "To emphasize how poisonous the snake is"
+        ]
+      },
+      {
+        "text": "What can be inferred about false signaling from the lecture?",
+        "choices": [
+          "It is used only by insects.",
+          "It involves sending misleading signals to trick other organisms.",
+          "It helps animals attract mates.",
+          "It occurs only during the mating season."
+        ]
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "audio": "audio/academic-extra/08.wav",
+    "title": "Advertising Appeals",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main purpose of the lecture?",
+        "choices": [
+          "To describe how advertisers appeal to different types of consumers",
+          "To explain why some advertisements fail",
+          "To compare visual and verbal communication styles",
+          "To analyze advertising strategies used by resort hotels"
+        ]
+      },
+      {
+        "text": "According to the lecture, how do advertisers attract visually oriented consumers?",
+        "choices": [
+          "By using detailed written descriptions",
+          "By using colorful and eye-catching images",
+          "By lowering the price of the product",
+          "By repeating the product name several times"
+        ]
+      },
+      {
+        "text": "Why does the professor mention the example of a resort hotel advertisement?",
+        "choices": [
+          "To show how expensive vacations are promoted",
+          "To criticize unrealistic images in advertisements",
+          "To illustrate how both visual and verbal techniques are used in advertising",
+          "To compare beach resorts in different countries"
+        ]
+      },
+      {
+        "text": "What can be inferred about verbally oriented consumers?",
+        "choices": [
+          "They are not influenced by images at all.",
+          "They dislike emotional expressions in advertisements.",
+          "They are less likely to buy products.",
+          "They prefer advertisements that use descriptive language."
+        ]
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "audio": "audio/academic-extra/09.wav",
+    "title": "Urban Trees",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main purpose of the lecture?",
+        "choices": [
+          "To explain why forests are economically important",
+          "To compare rural forests and urban forests",
+          "To describe additional benefits of trees in urban areas",
+          "To discuss the causes of flooding in cities"
+        ]
+      },
+      {
+        "text": "According to the lecture, how do trees help reduce air pollution in cities?",
+        "choices": [
+          "By blocking harmful gases with their leaves",
+          "By absorbing carbon dioxide and producing oxygen",
+          "By preventing cars from entering city centers",
+          "By reducing industrial production"
+        ]
+      },
+      {
+        "text": "Why are cities more likely to experience flooding when it rains?",
+        "choices": [
+          "Because cities receive more rainfall than rural areas",
+          "Because city trees absorb too much water",
+          "Because many city structures cannot absorb water",
+          "Because rain falls harder in cities"
+        ]
+      },
+      {
+        "text": "What can be inferred about cities that invest in planting more trees?",
+        "choices": [
+          "They are mainly concerned about improving tourism.",
+          "They recognize the environmental benefits trees provide.",
+          "They want to reduce construction costs.",
+          "They do not have enough concrete structures."
+        ]
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "audio": "audio/academic-extra/10.wav",
+    "title": "Animal Visual Communication",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main purpose of the lecture?",
+        "choices": [
+          "To explain how animals defend themselves from predators",
+          "To describe two types of visual communication used by animals",
+          "To compare human and animal communication",
+          "To discuss mating behaviors in birds"
+        ]
+      },
+      {
+        "text": "According to the lecture, what is one primary function of “badges”?",
+        "choices": [
+          "To help animals find food",
+          "To express submission to other animals",
+          "To ward off predators",
+          "To imitate other species"
+        ]
+      },
+      {
+        "text": "Why does the professor mention brightly-colored feathers of male birds?",
+        "choices": [
+          "To show that birds rely more on sound than sight",
+          "To provide an example of a badge used during mating",
+          "To explain how birds defend themselves",
+          "To compare birds with wolves and dogs"
+        ]
+      },
+      {
+        "text": "What can be inferred about “displays”?",
+        "choices": [
+          "They are only used when animals are in danger.",
+          "They always signal aggression.",
+          "They communicate an animal’s intentions through behavior.",
+          "They are less important than sound communication."
+        ]
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "audio": "audio/academic-extra/11.wav",
+    "title": "Group Feeding",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main topic of the lecture?",
+        "choices": [
+          "The differences between predators and prey",
+          "The hunting strategies of lions",
+          "How animals engage in group feeding",
+          "Why deer are vulnerable to predators"
+        ]
+      },
+      {
+        "text": "According to the lecture, why do lions hunt in groups?",
+        "choices": [
+          "Because they are not fast runners",
+          "Because prey animals can outrun a single lion",
+          "Because they prefer to eat together",
+          "Because they cannot find prey alone"
+        ]
+      },
+      {
+        "text": "How do deer make group feeding safer?",
+        "choices": [
+          "They hide in trees while eating.",
+          "They only feed at night.",
+          "Some deer watch for predators while others feed.",
+          "They chase predators away together."
+        ]
+      },
+      {
+        "text": "What can be inferred about the rotation system among deer?",
+        "choices": [
+          "It allows each deer to both feed and guard.",
+          "It prevents deer from forming large groups.",
+          "It makes deer more aggressive.",
+          "It helps deer hunt other animals."
+        ]
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "audio": "audio/academic-extra/12.wav",
+    "title": "Realism and Surrealism",
+    "intro": "Listen to an academic lecture.",
+    "questions": [
+      {
+        "text": "What is the main purpose of the lecture?",
+        "choices": [
+          "To explain how painting replaced sculpture in history",
+          "To compare two different approaches to painting",
+          "To describe the life of Leonardo da Vinci",
+          "To analyze dream symbolism in art"
+        ]
+      },
+      {
+        "text": "According to the lecture, what is a key characteristic of realism?",
+        "choices": [
+          "It focuses on dreamlike and abstract images.",
+          "It avoids depicting ordinary people.",
+          "It attempts to accurately reflect reality using detailed brushstrokes.",
+          "It developed only during the Middle Ages."
+        ]
+      },
+      {
+        "text": "Why does the professor mention Mona Lisa?",
+        "choices": [
+          "To provide an example of surrealist art",
+          "To illustrate how realism creates lifelike images",
+          "To compare Renaissance and modern paintings",
+          "To criticize Leonardo da Vinci’s technique"
+        ]
+      },
+      {
+        "text": "What can be inferred about surrealist painters?",
+        "choices": [
+          "They tried to limit imagination in their work.",
+          "They focused mainly on historical events.",
+          "They valued expressions of the subconscious mind.",
+          "They preferred realistic and detailed portraits."
+        ]
+      }
+    ]
+  }
+];
+
+const answerKeys={
+  announcement:{
+    1:["B","B"],2:["B","B"],3:["C","B"],4:["B","B"],5:["B","B"],
+    6:["B","C"],7:["B","A"],8:["B","A"],9:["A","B"],10:["B","B"],
+    11:["B","A"],12:["B","C"],13:["A","D"],14:["B","C"],15:["A","C"],
+    16:["B","D"],17:["C","D"],18:["B","D"],19:["C","C"],20:["B","C"],
+    21:["C","B"],22:["D","A"],23:["C","B"],24:["D","D"],25:["B","A"]
+  },
+  academic1:{
+    1:["B","D"],2:["C","B"],3:["C","A"],4:["A","B"],5:["B","B"],
+    6:["B","C"],7:["B","C"],8:["C","C"],9:["C","B"],10:["B","B"],
+    11:["A","C"],12:["C","B"],13:["B","C","A"],14:["C","A","C"],15:["C","B","A","C"]
+  },
+  academic2:{
+    1:["C","B","C"],2:["B","C","D"],3:["C","C","B"],4:["B","D","C","C"],
+    5:["C","B","C","A"],6:["B","C","D","C"],7:["C","B","B","C","D"],
+    8:["C","B","B"],9:["B","C","B","C"],10:["C","D","B","C","B"],11:["B","C","C","B"]
+  }
+,
+  academicExtra:{
+    1:["B","C","B"],2:["B","C","B","C"],3:["B","C","C","B"],4:["B","C","B","A"],
+    5:["B","C","B","C"],6:["B","C","B","C"],7:["C","B","B","B"],8:["A","B","C","D"],
+    9:["C","B","C","B"],10:["B","C","B","C"],11:["C","B","C","A"],12:["B","C","B","C"]
+  }
+,
+  campus:{
+    1:["A","B"],2:["B","C"],3:["C","B"],4:["A","B"],5:["B","C"],
+    6:["B","B"],7:["C","C"],8:["D","C"],9:["D","A"],10:["B","A"],
+    11:["A","B"],12:["A","B"],13:["A","C"],14:["C","A"],15:["B","A"]
+  }
+};
+const letters=["A","B","C","D"];
+const sections={
+  announcement:{label:"Announcement",items:items,storageKey:"listening-announcement-2026-03-answers",introLabel:"Announcement"},
+  academic1:{label:"학술주제 1",items:academicItems,storageKey:"listening-academic1-2026-03-answers",introLabel:"학술주제"},
+  academic2:{label:"학술주제 2",items:academic2Items,storageKey:"listening-academic2-2026-03-answers",introLabel:"학술주제"},
+  academicExtra:{label:"학술주제 추가",items:academicExtraItems,storageKey:"listening-academic-extra-2026-03-answers",introLabel:"학술주제 추가"},
+  campus:{label:"Campus Life",items:campusItems,storageKey:"listening-campus-2026-03-answers",introLabel:"Campus Life"}
+};
+let state={started:false,mode:"announcement",index:0,answers:{}};
+let lastRenderedKey=null;
+let timerId=null;
+let remaining=0;
+const els={menu:document.querySelector("#menu"),app:document.querySelector("#app"),list:document.querySelector("#list"),work:document.querySelector("#work"),status:document.querySelector("#status"),progress:document.querySelector("#progress"),sectionTitle:document.querySelector("#sectionTitle")};
+function currentSection(){return sections[state.mode]}
+function currentItems(){return currentSection().items}
+function loadAnswers(){state.answers=JSON.parse(localStorage.getItem(currentSection().storageKey)||"{}")}
+function save(){localStorage.setItem(currentSection().storageKey,JSON.stringify(state.answers))}
+function answerKey(itemIndex,qIndex){return itemIndex+"-"+qIndex}
+function totalQuestions(){return currentItems().reduce(function(sum,it){return sum+it.questions.length},0)}
+function answeredCount(){return Object.values(state.answers).filter(Boolean).length}
+function stopTimer(){if(timerId){clearInterval(timerId);timerId=null}}
+function formatTime(sec){var m=String(Math.floor(sec/60)).padStart(2,"0");var s=String(sec%60).padStart(2,"0");return m+":"+s}
+function updateTimer(){els.status.textContent="남은 시간 "+formatTime(remaining);var note=document.querySelector("#timerNote");if(note) note.textContent="남은 시간 "+formatTime(remaining)}
+function startTimer(){
+  stopTimer();
+  var list=currentItems();
+  var it=list[state.index];
+  remaining=it.questions.length*20;
+  updateTimer();
+  timerId=setInterval(function(){
+    remaining-=1;
+    updateTimer();
+    if(remaining<=0){stopTimer();if(state.index<list.length-1){state.index+=1;renderAll()}}
+  },1000);
+}
+function renderList(){
+  var section=currentSection();
+  els.list.innerHTML=currentItems().map(function(it,i){return '<button class="item '+(i===state.index?'active':'')+'" data-index="'+i+'"><small>'+section.introLabel+' '+it.n+'</small><strong>'+it.title+'</strong><span>'+it.questions.length+' questions</span></button>'}).join('');
+  document.querySelectorAll(".item").forEach(function(btn){btn.onclick=function(){state.index=Number(btn.dataset.index);renderAll()}});
+}
+function renderWork(){
+  stopTimer();
+  var section=currentSection();
+  var list=currentItems();
+  var it=list[state.index];
+  var sectionAnswers=answerKeys[state.mode]||{};
+  var correctAnswers=sectionAnswers[it.n]||null;
+  els.sectionTitle.textContent=section.label;
+  els.progress.textContent=it.n+" / "+list.length;
+  els.status.textContent="저장 "+answeredCount()+" / "+totalQuestions();
+  var questionsHtml=it.questions.map(function(q,qi){
+    var choicesHtml=q.choices.map(function(c,ci){
+      var val=letters[ci];
+      var selected=state.answers[answerKey(state.index,qi)]===val;
+      return '<button class="choice '+(selected?'selected':'')+'" data-q="'+qi+'" data-a="'+val+'"><span class="letter">'+val+'</span><span>'+c+'</span></button>';
+    }).join('');
+    return '<div class="q" data-q="'+qi+'"><h3>'+(qi+1)+') '+q.text+'</h3><div class="choices">'+choicesHtml+'</div><div class="answer-mark" data-mark="'+qi+'"></div></div>';
+  }).join('');
+  els.work.innerHTML='<div class="grid"><section class="card audio-card"><div class="audio-icon">▶</div><h2>'+section.introLabel+' '+it.n+'</h2><p>'+it.intro+'</p><audio id="audioPlayer" controls preload="metadata" src="'+it.audio+'"></audio><div class="timer-note" id="timerNote">듣기가 끝나면 제한시간 '+(it.questions.length*20)+'초가 시작됩니다.</div></section><section class="card question-card">'+questionsHtml+'<div class="nav"><button type="button" id="prevBtn">이전</button><button class="check-btn" type="button" id="checkBtn">정답 확인</button><span class="saved">선택 답안 자동 저장</span><button class="primary" type="button" id="nextBtn">다음</button></div><div class="check-summary" id="checkSummary"></div></section></div>';
+  document.querySelectorAll(".choice").forEach(function(btn){btn.onclick=function(){
+    var qi=Number(btn.dataset.q);
+    state.answers[answerKey(state.index,qi)]=btn.dataset.a;
+    save();
+    var group=btn.closest(".choices");
+    group.querySelectorAll(".choice").forEach(function(choice){choice.classList.remove("selected")});
+    btn.classList.add("selected");
+    btn.closest('.q').querySelector('.answer-mark').textContent='';
+    group.querySelectorAll('.choice').forEach(function(choice){choice.classList.remove('correct','wrong')});
+    document.querySelector('#checkSummary').textContent='';
+    if(!timerId) els.status.textContent="저장 "+answeredCount()+" / "+totalQuestions();
+  }});
+  document.querySelector("#prevBtn").onclick=function(){state.index=Math.max(0,state.index-1);renderAll()};
+  document.querySelector("#nextBtn").onclick=function(){state.index=Math.min(list.length-1,state.index+1);renderAll()};
+  document.querySelector("#checkBtn").onclick=function(){
+    if(!correctAnswers){document.querySelector('#checkSummary').textContent='이 유형은 정답 입력 준비 중입니다.';return;}
+    var correctCount=0;
+    it.questions.forEach(function(q,qi){
+      var chosen=state.answers[answerKey(state.index,qi)];
+      var correct=correctAnswers[qi];
+      var qEl=document.querySelector('.q[data-q="'+qi+'"]');
+      var mark=qEl.querySelector('.answer-mark');
+      qEl.querySelectorAll('.choice').forEach(function(choice){
+        choice.classList.remove('correct','wrong');
+        if(choice.dataset.a===correct) choice.classList.add('correct');
+        if(chosen && choice.dataset.a===chosen && chosen!==correct) choice.classList.add('wrong');
+      });
+      if(chosen===correct){correctCount+=1;mark.textContent='정답입니다. 정답: '+correct;}
+      else if(chosen){mark.textContent='오답입니다. 정답: '+correct;}
+      else{mark.textContent='미선택입니다. 정답: '+correct;}
+    });
+    document.querySelector('#checkSummary').textContent='점수: '+correctCount+' / '+it.questions.length;
+  };
+  document.querySelector("#audioPlayer").addEventListener("ended",startTimer,{once:true});
+  var renderKey=state.mode+"-"+state.index;
+  if(lastRenderedKey!==renderKey){els.work.scrollTop=0;document.documentElement.scrollTop=0;document.body.scrollTop=0;lastRenderedKey=renderKey}
+}
+function startSection(mode){state.started=true;state.mode=mode;state.index=0;loadAnswers();renderAll()}
+function renderAll(){els.menu.classList.toggle("hidden",state.started);els.app.classList.toggle("hidden",!state.started);if(!state.started){stopTimer();els.status.textContent="Menu";return}renderList();renderWork()}
+document.querySelector("#startAnnouncement").onclick=function(){startSection("announcement")};
+document.querySelector("#startAcademic1").onclick=function(){startSection("academic1")};document.querySelector("#startAcademic2").onclick=function(){startSection("academic2")};document.querySelector("#startAcademicExtra").onclick=function(){startSection("academicExtra")};document.querySelector("#startCampus").onclick=function(){startSection("campus")};
+document.querySelector("#backMenu").onclick=function(){state.started=false;renderAll()};
+loadAnswers();
+renderAll();</script>
+</body>
+</html>
